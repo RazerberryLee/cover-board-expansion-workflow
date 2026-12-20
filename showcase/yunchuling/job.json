@@ -1,0 +1,142 @@
+{
+  "targets": {
+    "4:3": {
+      "sizes": [
+        "960x720",
+        "1440x1080"
+      ],
+      "mode": "overlay",
+      "assets": [
+        "horizontal",
+        "quote"
+      ],
+      "refs": [
+        1,
+        2
+      ],
+      "dir": "4x3"
+    },
+    "3:4": {
+      "sizes": [
+        "1080x1440"
+      ],
+      "mode": "window",
+      "assets": [
+        "title",
+        "quote",
+        "portrait"
+      ],
+      "refs": [
+        1
+      ],
+      "dir": "3x4"
+    }
+  },
+  "assets": {
+    "horizontal": {
+      "label": "完整横题与花枝，含左上枝叶",
+      "region": [
+        0,
+        0,
+        436,
+        206
+      ],
+      "file": "ref-2.png"
+    },
+    "title": {
+      "label": "原版竖排题字",
+      "region": [
+        23,
+        16,
+        149,
+        314
+      ],
+      "file": "original-title.png"
+    },
+    "quote": {
+      "label": "两句金色原字作为一组，允许保持两行或整组横排一行",
+      "lines": [
+        [
+          18,
+          21,
+          295,
+          44
+        ],
+        [
+          136,
+          70,
+          312,
+          72
+        ]
+      ],
+      "region": [
+        18,
+        21,
+        430,
+        121
+      ],
+      "file": "original-quote.png"
+    },
+    "portrait": {
+      "label": "原稿下方女主人像，保留完整头肩及周围背景",
+      "crop": [
+        46,
+        16,
+        376,
+        406
+      ],
+      "feather": true,
+      "region": [
+        46,
+        16,
+        376,
+        406
+      ],
+      "file": "original-portrait.png"
+    }
+  },
+  "info": {
+    "rect": [
+      0,
+      618,
+      1080,
+      810
+    ],
+    "audio": true,
+    "width": 1080,
+    "height": 1920,
+    "duration": 11.8
+  },
+  "protected": [
+    [
+      928,
+      648,
+      122,
+      90
+    ]
+  ],
+  "text": [
+    "云初令",
+    "从前我只为别人而活",
+    "之后我只为我自己"
+  ],
+  "caption_track": {
+    "shape": [
+      944,
+      352
+    ],
+    "frames": 354,
+    "repair": [
+      0,
+      1000,
+      1080,
+      328
+    ],
+    "review": [
+      1.37,
+      5.43,
+      9.43,
+      10.37
+    ]
+  }
+}
